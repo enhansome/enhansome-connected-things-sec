@@ -198,7 +198,7 @@
                     "open_issues": 80,
                     "owner": "pentestfunctions",
                     "repo": "BlueDucky",
-                    "stars": 1918,
+                    "stars": 1920,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:49:44.850Z"
@@ -247,7 +247,7 @@
                     "open_issues": 37,
                     "owner": "bettercap",
                     "repo": "bettercap",
-                    "stars": 20369,
+                    "stars": 20370,
                     "topics": [
                       "ble",
                       "deauthentication-attack",
@@ -310,7 +310,7 @@
                     "open_issues": 13,
                     "owner": "fO-000",
                     "repo": "bluing",
-                    "stars": 1035,
+                    "stars": 1036,
                     "topics": [
                       "android",
                       "ble",
@@ -388,7 +388,7 @@
                     "open_issues": 3,
                     "owner": "sgxgsx",
                     "repo": "BlueToolkit",
-                    "stars": 751,
+                    "stars": 752,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -911,7 +911,7 @@
                 "open_issues": 0,
                 "owner": "W00t3k",
                 "repo": "Awesome-Cellular-Hacking",
-                "stars": 4152,
+                "stars": 4153,
                 "topics": [
                   "eviltwin",
                   "gsm",
@@ -937,8 +937,8 @@
                 "id": 80611216,
                 "language": "C",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-27T13:22:41Z",
-                "open_issues": 362,
+                "last_commit": "2026-11-28T07:27:13Z",
+                "open_issues": 381,
                 "owner": "open5gs",
                 "repo": "open5gs",
                 "stars": 2822,
@@ -1255,10 +1255,10 @@
                 "language": "Rust",
                 "license": "MIT",
                 "last_commit": "2026-08-11T15:27:34Z",
-                "open_issues": 102,
+                "open_issues": 103,
                 "owner": "ReFirmLabs",
                 "repo": "binwalk",
-                "stars": 14753,
+                "stars": 14756,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:49:44.850Z"
@@ -1279,7 +1279,7 @@
                 "open_issues": 45,
                 "owner": "onekey-sec",
                 "repo": "unblob",
-                "stars": 2668,
+                "stars": 2671,
                 "topics": [
                   "archive",
                   "compression",
@@ -1443,7 +1443,7 @@
                 "open_issues": 284,
                 "owner": "unicorn-engine",
                 "repo": "unicorn",
-                "stars": 9619,
+                "stars": 9625,
                 "topics": [
                   "arm",
                   "arm64",
@@ -1483,7 +1483,7 @@
                 "open_issues": 146,
                 "owner": "qilingframework",
                 "repo": "qiling",
-                "stars": 6204,
+                "stars": 6205,
                 "topics": [
                   "analysis",
                   "binary",
@@ -1513,10 +1513,10 @@
                 "language": "RobotFramework",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T16:42:40Z",
-                "open_issues": 475,
+                "open_issues": 474,
                 "owner": "renode",
                 "repo": "renode",
-                "stars": 3197,
+                "stars": 3203,
                 "topics": [
                   "arm",
                   "embedded-systems",
@@ -1589,8 +1589,8 @@
                 "id": 528991306,
                 "language": "C++",
                 "license": "LGPL-2.1",
-                "last_commit": "2026-11-27T17:07:10Z",
-                "open_issues": 82,
+                "last_commit": "2026-11-28T16:50:20Z",
+                "open_issues": 75,
                 "owner": "bochs-emu",
                 "repo": "Bochs",
                 "stars": 1403,
@@ -1614,7 +1614,7 @@
                 "open_issues": 48,
                 "owner": "pr0v3rbs",
                 "repo": "FirmAE",
-                "stars": 974,
+                "stars": 975,
                 "topics": [
                   "analysis",
                   "arbitration",
@@ -1784,11 +1784,11 @@
                     "id": 59771425,
                     "language": "C",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T17:53:23Z",
-                    "open_issues": 5106,
+                    "last_commit": "2026-11-28T13:38:18Z",
+                    "open_issues": 5055,
                     "owner": "zephyrproject-rtos",
                     "repo": "zephyr",
-                    "stars": 17203,
+                    "stars": 17205,
                     "topics": [
                       "bluetooth",
                       "bluetooth-le",
@@ -1834,7 +1834,7 @@
                 "open_issues": 2204,
                 "owner": "NationalSecurityAgency",
                 "repo": "ghidra",
-                "stars": 101511,
+                "stars": 101576,
                 "topics": [
                   "disassembler",
                   "reverse-engineering",
@@ -1855,11 +1855,11 @@
                 "id": 9405122,
                 "language": "Meson",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-26T19:06:03Z",
+                "last_commit": "2026-11-27T23:00:39Z",
                 "open_issues": 1968,
                 "owner": "frida",
                 "repo": "frida",
-                "stars": 23039,
+                "stars": 23056,
                 "topics": [
                   "frida",
                   "instrumentation",
@@ -1884,7 +1884,7 @@
                 "open_issues": 504,
                 "owner": "rizinorg",
                 "repo": "cutter",
-                "stars": 20281,
+                "stars": 20286,
                 "topics": [
                   "cutter",
                   "debugger",
@@ -1907,11 +1907,11 @@
                 "id": 40328394,
                 "language": "Python",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-27T06:15:40Z",
-                "open_issues": 828,
+                "last_commit": "2026-11-28T06:46:34Z",
+                "open_issues": 827,
                 "owner": "angr",
                 "repo": "angr",
-                "stars": 9425,
+                "stars": 9433,
                 "topics": [
                   "analysis",
                   "angr",
@@ -1954,7 +1954,7 @@
                 "language": "Python",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-25T08:45:59Z",
-                "open_issues": 19,
+                "open_issues": 18,
                 "owner": "joxeankoret",
                 "repo": "diaphora",
                 "stars": 4480,
@@ -1978,7 +1978,7 @@
                 "open_issues": 31,
                 "owner": "bootleg",
                 "repo": "ret-sync",
-                "stars": 2419,
+                "stars": 2420,
                 "topics": [
                   "binaryninja",
                   "debugger",
@@ -2038,7 +2038,7 @@
                     "open_issues": 2204,
                     "owner": "NationalSecurityAgency",
                     "repo": "ghidra",
-                    "stars": 101511,
+                    "stars": 101576,
                     "topics": [
                       "disassembler",
                       "reverse-engineering",
@@ -2160,7 +2160,7 @@
                     "open_issues": 140,
                     "owner": "secdev",
                     "repo": "scapy",
-                    "stars": 12720,
+                    "stars": 12719,
                     "topics": [
                       "network",
                       "network-analysis",
@@ -2192,8 +2192,8 @@
                     "id": 39396258,
                     "language": "C",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-27T13:54:30Z",
-                    "open_issues": 60,
+                    "last_commit": "2026-11-28T11:11:36Z",
+                    "open_issues": 61,
                     "owner": "obgm",
                     "repo": "libcoap",
                     "stars": 924,
@@ -2245,7 +2245,7 @@
                     "open_issues": 305,
                     "owner": "contiki-ng",
                     "repo": "contiki-ng",
-                    "stars": 1547,
+                    "stars": 1548,
                     "topics": [
                       "6lowpan",
                       "6lowpan-border-router",
@@ -2373,7 +2373,7 @@
                     "open_issues": 87,
                     "owner": "niklashigi",
                     "repo": "apk-mitm",
-                    "stars": 5153,
+                    "stars": 5152,
                     "topics": [
                       "android",
                       "apk",
@@ -2424,7 +2424,7 @@
                     "open_issues": 78,
                     "owner": "httptoolkit",
                     "repo": "frida-interception-and-unpinning",
-                    "stars": 2339,
+                    "stars": 2340,
                     "topics": [
                       "android",
                       "certificate",
@@ -2538,10 +2538,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T13:09:17Z",
-                    "open_issues": 464,
+                    "open_issues": 471,
                     "owner": "prowler-cloud",
                     "repo": "prowler",
-                    "stars": 15340,
+                    "stars": 15342,
                     "topics": [
                       "aws",
                       "azure",
@@ -2583,7 +2583,7 @@
                     "open_issues": 298,
                     "owner": "nccgroup",
                     "repo": "ScoutSuite",
-                    "stars": 7889,
+                    "stars": 7888,
                     "topics": [
                       "auditing",
                       "aws",
@@ -2611,7 +2611,7 @@
                     "open_issues": 39,
                     "owner": "RhinoSecurityLabs",
                     "repo": "pacu",
-                    "stars": 5404,
+                    "stars": 5403,
                     "topics": [
                       "aws",
                       "aws-security",
@@ -2638,7 +2638,7 @@
                     "open_issues": 41,
                     "owner": "sa7mon",
                     "repo": "S3Scanner",
-                    "stars": 3183,
+                    "stars": 3182,
                     "topics": [
                       "aws",
                       "bugbounty",
@@ -2666,7 +2666,7 @@
                     "open_issues": 9,
                     "owner": "BishopFox",
                     "repo": "cloudfox",
-                    "stars": 2634,
+                    "stars": 2633,
                     "topics": [
                       "aws",
                       "cloud",
@@ -2747,7 +2747,7 @@
                     "open_issues": 41,
                     "owner": "swisskyrepo",
                     "repo": "PayloadsAllTheThings",
-                    "stars": 83002,
+                    "stars": 83018,
                     "topics": [
                       "bounty",
                       "bugbounty",
@@ -2804,7 +2804,7 @@
                 "open_issues": 8,
                 "owner": "jaredthecoder",
                 "repo": "awesome-vehicle-security",
-                "stars": 4803,
+                "stars": 4805,
                 "topics": [
                   "automotive",
                   "awesome",
@@ -2962,7 +2962,7 @@
                     "open_issues": 3,
                     "owner": "bad-antics",
                     "repo": "nullsec-flipper-suite",
-                    "stars": 96,
+                    "stars": 95,
                     "topics": [
                       "badusb",
                       "flipper-zero",
@@ -3085,7 +3085,7 @@
                     "open_issues": 98,
                     "owner": "threat9",
                     "repo": "routersploit",
-                    "stars": 13350,
+                    "stars": 13354,
                     "topics": [
                       "bruteforce",
                       "creds",
@@ -3204,7 +3204,7 @@
                     "open_issues": 8,
                     "owner": "w3h",
                     "repo": "isf",
-                    "stars": 257,
+                    "stars": 258,
                     "topics": [
                       "ics-exp",
                       "ics-poc",
@@ -3672,7 +3672,7 @@
                 "open_issues": 40,
                 "owner": "lanmaster53",
                 "repo": "recon-ng",
-                "stars": 6072,
+                "stars": 6073,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:49:44.850Z"
@@ -4252,7 +4252,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T18:53:30.528Z",
+    "last_updated": "2026-11-28T17:29:36.966Z",
     "original_repository_info": {
       "archived": false,
       "description": "A Curated list of Security Resources for all connected things",
